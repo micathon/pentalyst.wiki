@@ -1,6 +1,6 @@
-Welcome to the cooperscript wiki!
+Welcome to the psyvascript wiki!
 
-[Cooperscript](http://treenimation.net/coophoria/cooperscript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). Coophoria source files have a .COOP extension. 
+[Psyvascript](http://treenimation.net/psyvaspace/psyvascript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). Psyvascript source files have a .PSYVA extension. 
 
 ## Differences from Python
 *    Parentheses, not whitespace
