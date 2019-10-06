@@ -1,6 +1,6 @@
-Welcome to the psyvascript wiki!
+Welcome to the agilysto wiki!
 
-[Psyvascript](http://treenimation.net/psyvaspace/psyvascript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). Psyvascript source files have a .PSYVA extension. 
+[Agilysto](http://treenimation.net/picrolyte/impagicom/agilysto/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). Agilysto source files have a .LYST extension. AGILystO stands for Artificial General Intelligence Lyst Oriented scripting language. The sister project is an AI engine called [Impagicom](http://treenimation.net/picrolyte/impagicom/).
 
 ## Differences from Python
 *    Parentheses, not whitespace
