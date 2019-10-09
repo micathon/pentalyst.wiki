@@ -1,10 +1,11 @@
-Welcome to the agilysto wiki!
+Welcome to the jtripple wiki!
 
-[Agilysto](http://treenimation.net/picrolyte/impagicom/agilysto/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). Agilysto source files have a .LYST extension.
+[JTripple](http://jtripple.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). JTripple source files have a .JTRP extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
+*    Integration with JTML
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
