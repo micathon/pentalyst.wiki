@@ -1,11 +1,11 @@
-Welcome to the jtripple wiki!
+Welcome to the preeftix wiki!
 
-[JTripple](http://jtripple.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes). JTripple source files have a .JTRP extension.
+[Preeftix](http://preeftix.org) (implemented in Java) is a Python dialect in which all operators precede their operands (prefix). Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Preeftix and Preeftags source files have .PFTX and .PFTG extensions, respectively.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with JTML
+*    Integration with Preeftags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
