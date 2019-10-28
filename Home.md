@@ -1,11 +1,11 @@
-Welcome to the preeftix wiki!
+Welcome to the jynolisp wiki!
 
-[Preeftix](http://preeftix.org) (implemented in Java) is a Python dialect in which all operators precede their operands (prefix). Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Preeftix and Preeftags source files have .PFTX and .PFTG extensions, respectively.
+[JynoLisp](http://jynolisp.org) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). JynoLisp and JynoTags source files have .JYN and .JYNT extensions, respectively. JynoLisp includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Preeftags
+*    Integration with JynoTags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
