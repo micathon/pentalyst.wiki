@@ -1,11 +1,11 @@
-Welcome to the jynolisp wiki!
+Welcome to the remolisp wiki!
 
-[JynoLisp](http://jynolisp.org) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). JynoLisp and JynoTags source files have .JYN and .JYNT extensions, respectively. JynoLisp includes features of Java, Python, and Lisp, and is implemented in Java.
+[Remolisp](http://treenimation.net/remoclubs/remolisp/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Remolisp and Remodisq source files have .RLSP and .RDSQ extensions, respectively. Remolisp includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with JynoTags
+*    Integration with Remodisq
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
