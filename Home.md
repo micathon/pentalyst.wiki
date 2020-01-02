@@ -1,11 +1,11 @@
-Welcome to the remolisp wiki!
+Welcome to the psyvascript wiki!
 
-[Remolisp](http://treenimation.net/remoclubs/remolisp/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Remolisp and Remodisq source files have .RLSP and .RDSQ extensions, respectively. Remolisp includes features of Java, Python, and Lisp, and is implemented in Java.
+[Psyvascript](http://treenimation.net/psyvaspace/psyvascript/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Psyvascript and Psyvatags source files have .SYVA and .SYVT extensions, respectively. Psyvascript includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Remodisq
+*    Integration with Psyvatags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
