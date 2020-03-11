@@ -1,6 +1,6 @@
 Welcome to the cooperscript wiki!
 
-[Cooperscript](http://treenimation.net/cooperscript/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Cooperscript and Coopertags source files have .COOP and .CPTG extensions, respectively. Psyvascript includes features of Java, Python, and Lisp, and is implemented in Java.
+[Cooperscript](http://treenimation.net/cooperhub/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Cooperscript and Coopertags source files have .COOP and .CPTG extensions, respectively. Psyvascript includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
