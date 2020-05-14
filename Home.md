@@ -12,4 +12,4 @@ Welcome to the cooperscript wiki!
 *    Drops iterators and generators
 *    Adds lambdas
 *    Adds quote and list-compile functions, treating code as data
-*    Adds con, car and cdr functionality
+*    Adds cons, car and cdr functionality
