@@ -1,11 +1,11 @@
-Welcome to the cooperscript wiki!
+Welcome to the picrony wiki!
 
-[Cooperscript](http://treenimation.net/cooperscript/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Cooperscript and Coopertags source files have .COOP and .CPTG extensions, respectively. Cooperscript includes features of Java, Python, and Lisp, and is implemented in Java.
+[Picrony](http://treenimation.net/picrony/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Picrony and Picrotags source files have .PCY and .PCTG extensions, respectively. Picrony includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Coopertags
+*    Integration with Picrotags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
