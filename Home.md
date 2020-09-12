@@ -1,11 +1,11 @@
-Welcome to the cooperscript wiki!
+Welcome to the dymotalk wiki!
 
-[Cooperscript](http://treenimation.net/cooperscript/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Cooperscript and Coopertags source files have .COOP and .CPTG extensions, respectively. Cooperscript includes features of Java, Python, and Lisp, and is implemented in Java.
+[Dymotalk](http://treenimation.net/dymotree/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Dymotalk and Dymotags source files have .DMTK and .DMTG extensions, respectively. Dymotalk includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Coopertags
+*    Integration with Dymotags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
