@@ -1,6 +1,6 @@
 Welcome to the jilspeak wiki!
 
-[Jettelspeak](http://treenimation.net/jettelapps/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Jettelspeak and Jetteltags source files have .JLSP and .JTAG extensions, respectively. Jettelspeak includes features of Java, Python, and Lisp, and is implemented in Java.
+[Jettelspeak](http://treenimation.net/jettelware/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Jettelspeak and Jetteltags source files have .JLSP and .JTAG extensions, respectively. Jettelspeak includes features of Java, Python, and Lisp, and is implemented in Java.
 
 ## Differences from Python
 *    Parentheses, not whitespace
