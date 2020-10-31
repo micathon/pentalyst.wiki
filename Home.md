@@ -1,11 +1,11 @@
 Welcome to the jettelspeak wiki!
 
-[Jettelspeak](http://treenimation.net/groopjet/language/) is a Python dialect in which all operators precede their operands. Parentheses are used for all grouping (except string literals, which are delimited with double quotes). Jettelspeak and Jetteltags source files have .JLSP and .JTAG extensions, respectively. Jettelspeak includes features of Java, Python, and Lisp, and is implemented in Java.
+[Parscolin](http://treenimation.net/parscoland/language/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parscolin source files have a .PSCO extension. Parscotags files (the sister language of Parscolin, a text markup language) have a .PSTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Jetteltags
+*    Integration with Parscotags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
