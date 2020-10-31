@@ -1,4 +1,4 @@
-Welcome to the jettelspeak wiki!
+Welcome to the parscolin wiki!
 
 [Parscolin](http://treenimation.net/parscoland/language/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parscolin source files have a .PSCO extension. Parscotags files (the sister language of Parscolin, a text markup language) have a .PSTG extension.
 
