@@ -1,11 +1,11 @@
-Welcome to the jarcotalk wiki!
+Welcome to the parvascript wiki!
 
-[Jarcotalk](http://treenimation.net/jarcomatic/language/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jarcotalk source files have a .JCTK extension. Jarcotags files (the sister language of Jarcotalk, a text markup language) have a .JCTG extension.
+[Parvascript](http://treenimation.net/parvascape/language/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parvascript source files have a .PVAS extension. Parvatags files (the sister language of Parvascript, a text markup language) have a .PVTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Jarcotags
+*    Integration with Parvatags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
