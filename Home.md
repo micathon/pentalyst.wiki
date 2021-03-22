@@ -1,6 +1,6 @@
 Welcome to the parvascript wiki!
 
-[Parvascript](http://treenimation.net/parvascript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parvascript source files have a .PVAS extension. Parvatags files (the sister language of Parvascript, a text markup language) have a .PVTG extension.
+[Parvascript](http://treenimation.net/parvacademy/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parvascript source files have a .PVAS extension. Parvatags files (the sister language of Parvascript, a text markup language) have a .PVTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
