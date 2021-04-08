@@ -1,6 +1,6 @@
 Welcome to the jooperscript wiki!
 
-[Jooperscript](http://treenimation.net/jooperscript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jooperscript source files have a .JOOP extension. Soopertags files (the sister language of Jooperscript, a text markup language) have a .SPTG extension.
+[Jooperscript](http://treenimation.net/jooperland/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jooperscript source files have a .JOOP extension. Soopertags files (the sister language of Jooperscript, a text markup language) have a .SPTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
