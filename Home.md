@@ -1,11 +1,11 @@
-Welcome to the parvascript wiki!
+Welcome to the jooperscript wiki!
 
-[Parvascript](http://treenimation.net/parvacademy/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parvascript source files have a .PVAS extension. Parvatags files (the sister language of Parvascript, a text markup language) have a .PVTG extension.
+[Jooperscript](http://treenimation.net/jooperscript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jooperscript source files have a .JOOP extension. Soopertags files (the sister language of Jooperscript, a text markup language) have a .SPTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Parvatags
+*    Integration with Soopertags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("scool" defs.)
