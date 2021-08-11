@@ -1,6 +1,6 @@
 Welcome to the MoboLisp wiki!
 
-[MoboLisp](http://treenimation.net/mobopages/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Soopertree source files have a .MOOB extension. MoboTags files (the sister language of MoboLisp, a text markup language) have a .MBTG extension.
+[MoboLisp](http://treenimation.net/moborigin/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Soopertree source files have a .MOOB extension. MoboTags files (the sister language of MoboLisp, a text markup language) have a .MBTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
