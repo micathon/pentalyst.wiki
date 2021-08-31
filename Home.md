@@ -1,6 +1,6 @@
-Welcome to the Twilisp wiki!
+Welcome to the MoboLisp wiki!
 
-[Twilisp](http://treenimation.net/twindoteach/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Twilisp source files have a .TWLP extension. TwindoTags files (the sister language of Twilisp, a text markup language) have a .TWTG extension.
+[MoboLisp](http://treenimation.net/moborigin/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). MoboLisp source files have a .MOOB extension. MoboTags files (the sister language of MoboLisp, a text markup language) have a .MBTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
