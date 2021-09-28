@@ -1,6 +1,6 @@
-Welcome to the Aljebrist wiki!
+Welcome to the Fondapaint wiki!
 
-[Aljebrist](http://treenimation.net/aljegrid/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Aljebrist source files have a .ALJ extension. Aljegroup files (the sister language of Aljebrist, a text markup language) have a .ALJP extension.
+[Fondapaint](http://treenimation.net/fondapaint/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Fondapaint source files have a .FOND extension. Fondocs files (the sister language of Fondapaint, a text markup language) have a .FONDX extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
