@@ -8,7 +8,7 @@ Welcome to the Fondapaint wiki!
 *    Integration with Soopertags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
-*    Adds interfaces ("scool" defs.)
+*    Adds interfaces ("hedron" defs.)
 *    Drops iterators and generators
 *    Adds lambdas
 *    Adds quote and list-compile functions, treating code as data
