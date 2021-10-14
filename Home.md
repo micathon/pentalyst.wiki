@@ -1,6 +1,6 @@
 Welcome to the Cooperscript wiki!
 
-[Cooperscript](http://treenimation.net/cooperscript/) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Cooperscript source files have a .COOP extension. Coopertags files (the sister language of Cooperscript, a text markup language) have a .CPTG extension.
+[Cooperscript](http://cooperscript.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Cooperscript source files have a .COOP extension. Coopertags files (the sister language of Cooperscript, a text markup language) have a .CPTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
