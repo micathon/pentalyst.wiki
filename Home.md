@@ -1,6 +1,6 @@
-Welcome to the Jyalog wiki!
+Welcome to the Trinodec wiki!
 
-[Jyalog](http://jyalog.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jyalog source files have a .JYG extension. Jyatags files (the sister language of Jyalog, a text markup language) have a .JYTG extension.
+[Trinodec](http://trinodec.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Trinodec source files have a .TRND extension. Trinotext files (the sister language of Trinodec, a text markup language) have a .TRTX extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
