@@ -1,11 +1,11 @@
-Welcome to the Trinodec wiki!
+Welcome to the Psybergram wiki!
 
-[Trinodec](http://trinodec.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Trinodec source files have a .TRND extension. Trinotext files (the sister language of Trinodec, a text markup language) have a .TRTX extension.
+[Psybergram](http://psybergram.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Psybergram source files have a .PSYG extension. Psybertags files (the sister language of Psybergram, a text markup language) have a .PSYT extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Jyatags
+*    Integration with Psybertags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
