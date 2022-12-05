@@ -1,11 +1,11 @@
-Welcome to the Euphegram wiki!
+Welcome to the Blugraze wiki!
 
-[Euphegram](http://euphegram.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Euphegram source files have a .EGRM extension. EGML files (the sister language of Euphegram) have a .EGML extension.
+[Blugraze](http://blugraze.com) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Blugraze source files have a .BLUG extension. BGML files (the sister language of Blugraze) have a .BGML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with EGML
+*    Integration with BGML
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
