@@ -1,11 +1,11 @@
-Welcome to the Glooscript wiki!
+Welcome to the Psybergram wiki!
 
-[Glooscript](http://glooscript.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Glooscript source files have a .GLOO extension. Glootags files (the sister language of Glooscript) have a .GLOT extension.
+[Psybergram](http://psybergram.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Psybergram source files have a .PGRM extension. Psybertags files (the sister language of Psybergram) have a .PTAG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Glootags
+*    Integration with Psybertags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
