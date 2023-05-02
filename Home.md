@@ -1,11 +1,11 @@
-Welcome to the Euphegram wiki!
+Welcome to the Fermotalk wiki!
 
-[Euphegram](http://euphegram.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Euphegram source files have a .EGRM extension. EGML files (the sister language of Psybergram) have a .EGML extension.
+[Fermotalk](http://fermotalk.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Fermotalk source files have a .FMTK extension. Fermotags files (the sister language of Fermotalk) have a .FMTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with EGML
+*    Integration with Fermotags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
