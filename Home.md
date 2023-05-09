@@ -1,6 +1,6 @@
 Welcome to the Knodathon wiki!
 
-[Knodathon](http://treenimation.net/knodemaker/knodathon.html) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Knodathon source files have a .KNOD extension. KDML files (KnoDathon Markup Language) have a .KDML extension.
+[Knodathon](http://knodathon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Knodathon source files have a .KNOD extension. KDML files (KnoDathon Markup Language) have a .KDML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
