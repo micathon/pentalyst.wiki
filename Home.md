@@ -1,11 +1,11 @@
-Welcome to the Knodathon wiki!
+Welcome to the Xyanode wiki!
 
-[Knodathon](http://knodathon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Knodathon source files have a .KNOD extension. KDML files (KnoDathon Markup Language) have a .KDML extension.
+[Xyanode](http://xyanode.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Xyanode source files have a .XYN extension. XYML files (XYanode Markup Language) have a .XYML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with KDML
+*    Integration with XYML
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
