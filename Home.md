@@ -1,11 +1,11 @@
-Welcome to the Xyanode wiki!
+Welcome to the Jooperscript wiki!
 
-[Xyanode](http://xyanode.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Xyanode source files have a .XYN extension. XyML files (Xyanode Markup Language) have a .XYML extension.
+[Jooperscript](http://jooperscript.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jooperscript source files have a .JOOP extension. Joopertags files (text markup language) have a .JPTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with XyML
+*    Integration with Joopertags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
