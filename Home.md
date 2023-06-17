@@ -1,11 +1,11 @@
-Welcome to the Jooperscript wiki!
+Welcome to the Joopathon wiki!
 
-[Jooperscript](http://jooperscript.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Jooperscript source files have a .JP extension. Joopertags files (text markup language) have a .JPTG extension.
+[Joopathon](http://joopathon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Joopathon source files have a .JP extension. JPML files (text markup language) have a .JPML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Joopertags
+*    Integration with JPML
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
