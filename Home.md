@@ -1,11 +1,11 @@
 Welcome to the Cympathon wiki!
 
-[Cympathon](http://cympathon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Cympathon source files have a .CYMP extension. CYML files (text markup language) have a .CYML extension.
+[Cympathon](http://cympathon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Cympathon source files have a .CYMP extension. Cympatags files (text markup language) have a .CYMT extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with CYML
+*    Integration with Cympatags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
