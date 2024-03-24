@@ -1,11 +1,11 @@
-Welcome to the Cympathon wiki!
+Welcome to the DefunScript wiki!
 
-[Cympathon](http://cympathon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Cympathon source files have a .CYMP extension. Cympatags files (text markup language) have a .CYMT extension.
+[DefunScript](http://defunscript.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). DefunScript source files have a .DFNS extension. DefunTags files (text markup language) have a .DFNT extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Cympatags
+*    Integration with DefunTags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
