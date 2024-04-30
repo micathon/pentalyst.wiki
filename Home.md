@@ -1,6 +1,6 @@
-Welcome to the Tyxaphon wiki!
+Welcome to the Tryxaphon wiki!
 
-[Tyxaphon](http://tyxaphon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Tyxaphon source files have a .TYX extension. TYML files (Tyxaphon Markup Language) have a .TYML extension.
+[Tryxaphon](http://tryxaphon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Tryxaphon source files have a .TYX extension. TYML files (Tryxaphon Markup Language) have a .TYML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
