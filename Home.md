@@ -1,11 +1,11 @@
-Welcome to the Parmython wiki!
+Welcome to the Parthonyte wiki!
 
-[Parmython](http://parmython.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parmython source files have a .PMY extension. Parmytags files (text markup language) have a .PMTG extension.
+[Parthonyte](http://parthonyte.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parthonyte source files have a .PTHY extension. Parthotags files (text markup language) have a .POTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Parmytags
+*    Integration with Parthotags
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
