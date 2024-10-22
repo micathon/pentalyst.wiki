@@ -1,11 +1,11 @@
-Welcome to the Parthonyte wiki!
+Welcome to the Chatrithon wiki!
 
-[Parthonyte](http://parthonyte.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parthonyte source files have a .PTHY extension. Parthotags files (text markup language) have a .POTG extension.
+[Chatrithon](http://chatrithon.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Chatrithon source files have a .CHON extension. Datrithon files (text markup language) have a .DATN extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Parthotags
+*    Integration with Datrithon
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
