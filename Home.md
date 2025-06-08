@@ -6,6 +6,7 @@ Welcome to the Parthonyte wiki!
 *    Parentheses, not whitespace
 *    Operators come before their operands
 *    Integration with Parthotags
+*    Interoperable with Java
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
 *    Adds interfaces ("hedron" defs.)
