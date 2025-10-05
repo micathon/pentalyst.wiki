@@ -1,6 +1,6 @@
-Welcome to the VaquaTalk wiki!
+Welcome to the Vaquatar wiki!
 
-[VaquaTalk](http://vaquatalk.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). VaquaTalk source files have a .VQT extension. VQML files (text markup language) have a .VQML extension.
+[Vaquatar](http://vaquatar.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Vaquatar source files have a .VQT extension. VQML files (text markup language) have a .VQML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
