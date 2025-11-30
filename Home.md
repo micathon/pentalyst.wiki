@@ -1,11 +1,11 @@
-Welcome to the Parthonyte wiki!
+Welcome to the Themapole wiki!
 
-[Parthonyte](http://parthonyte.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Parthonyte source files have a .PTHY extension. Parthotags files (text markup language) have a .POTG extension.
+[Themapole](http://themapole.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Themapole source files have a .TOPL extension. TPML files (ThemaPole Markup Language) have a .TPML extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with Parthotags
+*    Integration with TPML
 *    Interoperable with Java
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
