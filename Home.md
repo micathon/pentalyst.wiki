@@ -1,11 +1,11 @@
-Welcome to the Themapole wiki!
+Welcome to the Penthemal wiki!
 
-[Themapole](http://themapole.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Themapole source files have a .TOPL extension. TPML files (ThemaPole Markup Language) have a .TPML extension.
+[Penthemal](http://penthemal.org) is a Python dialect in which all operators precede their operands, and parentheses are used for all grouping (except string literals, which are delimited with double quotes, also statements are separated by semicolons). Penthemal source files have a .PNTM extension. Thematags files (text markup language) have a .TMTG extension.
 
 ## Differences from Python
 *    Parentheses, not whitespace
 *    Operators come before their operands
-*    Integration with TPML
+*    Integration with Thematags
 *    Interoperable with Java
 *    Information hiding (public/private)
 *    Single, not multiple inheritance
